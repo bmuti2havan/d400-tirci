@@ -89,13 +89,15 @@ button:focus-visible{outline:3px solid var(--sari);outline-offset:2px}
 
 #direksiyon{position:absolute;left:calc(10px + var(--l));bottom:8px;width:min(200px,47vh);aspect-ratio:1}
 #teker{width:100%;height:100%;will-change:transform;transform-origin:50.1% 51.1%}#teker img{width:100%;height:100%;display:block;pointer-events:none;filter:brightness(1.35) contrast(1.05) drop-shadow(0 0 1px #cfe6f2aa) drop-shadow(0 6px 12px #000a)}
-.kabinde #teker{opacity:0}
+.kabinde #teker{opacity:.96}
 .kabinde .hiz,.kabinde #harita{display:none}
 .kabinde .orta-alt{bottom:4px;grid-template-columns:40px auto 40px}
 .kabinde .sinyal{height:34px;width:40px;opacity:.75}.kabinde .dugmeler{grid-column:2;grid-row:1}
 .kabinde .dugmeler button{background:#0b0f1499;border-width:1px}
 .kabinde .ust-sag{background:#0b0f1488}
 .kabinde .pedal{opacity:.88}
+#bKorna{position:absolute;left:calc(8px + min(200px,47vh) + var(--l));bottom:8px;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 28%,#4a525c,#14181d 70%);border:3px solid #ffb000;box-shadow:0 5px 14px #000a}#bKorna.on{background:#ffb000;transform:scale(.94)}
+#direksiyon.korna #teker img{filter:brightness(1.6)}
 #oklar{position:absolute;left:calc(10px + var(--l));bottom:14px;display:flex;gap:10px}
 #oklar button{width:74px;height:86px;border-radius:14px;background:#0b0f14b8;border:2px solid #ffffff38;font-size:30px}
 #oklar button.on{background:var(--mavi)}

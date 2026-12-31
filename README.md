@@ -19,6 +19,9 @@ Avsallar – Alanya arasında tır sürme oyunu (tarayıcıda, telefonu yan tutu
 - "Plant Series – Palm Tree" — UPWARD (https://sketchfab.com/3d-models/e8c0ea53410947b0b7f20d33702f4098), CC BY (resme çevrildi)
 - "Cypress tree" — ElectroNick (https://sketchfab.com/3d-models/249d8cb553a8469e9d645713f8e96ed1), CC BY (resme çevrildi)
 - "Banana Plant" — evolveduk (https://sketchfab.com/3d-models/85695b82c7ba4b3497a663616cc3bf25), CC BY (resme çevrildi)
+- "Pine Tree" — evolveduk (https://sketchfab.com/3d-models/d45218a3fab349e5b1de040f29e7b6f9), CC BY (resme çevrildi)
+- "POPLAR TREE - HIGHT TEXTURE LOW-POLY MODEL" — T_i_a_D (https://sketchfab.com/3d-models/ec7c1d301bbc43dca5fe5f0650148d13), CC BY (resme çevrildi)
+- "Cliff Shrub For Terrain" — Natural_Disbuster (https://sketchfab.com/3d-models/7a0f2bf2982c4ff8bacc67856fdbfae2), CC BY (resme çevrildi)
 - "Milano '95 - Low poly model" — Daniel Zhabotinsky (https://sketchfab.com/3d-models/122a22d210234596ad23623588d0d166), CC BY
 - "Kiri '10 - Low poly model" — Daniel Zhabotinsky (https://sketchfab.com/3d-models/7fd6e15785fa4aa9bfd6e31eb7c97ba6), CC BY
 - "Ace '11 - Low Poly model" — Daniel Zhabotinsky (https://sketchfab.com/3d-models/055ff8a21b8d4d279debca089e2fafcd), CC BY
