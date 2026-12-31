@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#0f1318">
+<meta name="mobile-web-app-capable" content="yes">
+<title>D400 Tırcı: Antalya – Alanya</title>
+<link rel="stylesheet" href="tir.css?s=4d3ee37b">
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="yukleniyor" class="ekran">
+  <div class="kalkan">D400</div>
+  <h1>Akdeniz yolu hazırlanıyor</h1>
+  <div class="cubuk"><i id="yCubuk"></i></div>
+  <p id="yYazi">Harita indiriliyor</p>
+</div>
+
+<div id="menu" class="ekran gizli">
+  <div class="sol">
+    <div class="baslik"><div class="kalkan">D400</div><div><h1>Tırcı</h1><p>Avsallar – Alanya</p></div></div>
+    <button class="levha ana" data-is="isler">Yük al <small>Teslim et, para kazan</small></button>
+    <button class="levha" data-is="serbest">Serbest sür <small>Acele yok, manzaranın tadını çıkar</small></button>
+    <button class="levha" data-is="garaj">Garaj <small>Boya, motor, fren</small></button>
+    <button class="levha" data-is="ayar">Ayarlar <small>Kumanda, hava, ses</small></button>
+  </div>
+  <div class="kunye-kart"><b id="mPara"></b><span id="mRutbe"></span><span id="mKm"></span><span id="mHava"></span></div>
+</div>
+
+<div id="isler" class="ekran panel gizli"><header><button class="geri">‹ Geri</button><h2>Yük pazarı</h2><span id="iHava"></span></header><div id="isListe" class="kartlar"></div></div>
+<div id="garaj" class="ekran panel yari gizli"><header><button class="geri">‹ Geri</button><h2>Garaj</h2><span id="gPara"></span></header><div id="gIc"></div></div>
+<div id="ayar" class="ekran panel gizli"><header><button class="geri">‹ Geri</button><h2>Ayarlar</h2><span></span></header><div id="aIc"></div></div>
+<div id="duraklat" class="ekran panel kucuk gizli">
+  <h2>Mola</h2>
+  <button class="levha ana" data-is="devam">Yola devam</button>
+  <button class="levha" data-is="ayar">Ayarlar</button>
+  <button class="levha" data-is="duzelt">Tırı yola al</button>
+  <button class="levha" data-is="anamenu">Ana menü</button>
+</div>
+<div id="sonuc" class="ekran panel kucuk gizli"><div id="sIc"></div><button class="levha ana" data-is="isler">Yeni yük al</button><button class="levha" data-is="devam">Sürmeye devam et</button></div>
+
+<div id="hud" class="gizli">
+  <div class="ust-sol"><button id="bMola" class="yuv" aria-label="Mola">❚❚</button><button id="bKam" class="yuv" aria-label="Kamera"><svg viewBox="0 0 24 24" width="21" height="21" fill="#fff"><path d="M3 7h11a1 1 0 0 1 1 1v2.5l5-3v9l-5-3V16a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z"/></svg></button><canvas id="harita" width="150" height="190"></canvas></div>
+  <div class="rota">
+    <div class="rota-yazi"><b id="rBaslik">Serbest sürüş</b><span id="rKalan"></span></div>
+    <canvas id="serit" width="720" height="56"></canvas>
+    <div id="yonlendirme" class="gizli"></div>
+  </div>
+  <div class="ust-sag">
+    <div class="para" id="hPara"></div>
+    <label>Yakıt<i><u id="hYakit"></u></i></label>
+    <label>Hasar<i><u id="hHasar"></u></i></label>
+    <label id="lYuk">Yük<i><u id="hYuk"></u></i></label>
+    <div id="hHava"></div>
+  </div>
+  <div id="bildirim"></div>
+  <div class="orta-alt">
+    <button id="bSol" class="sinyal">◀</button>
+    <div class="hiz"><div id="hLimit" class="limit">80</div><div><b id="hHiz">0</b><small>km/sa</small></div><em id="hVites">D</em></div>
+    <button id="bSag" class="sinyal">▶</button>
+    <div class="dugmeler">
+      <button id="bVites">D / R</button><button id="bKorna">Korna</button><button id="bFar">Far</button><button id="bSabit">Sabit hız</button><button id="bMotorFren">Motor freni</button><button id="bDortlu">Dörtlü</button>
+    </div>
+  </div>
+  <div id="direksiyon"><div id="teker"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="86" fill="none" stroke="#14171c" stroke-width="24"/><circle cx="100" cy="100" r="86" fill="none" stroke="#3a414c" stroke-width="2"/><path d="M20 96 L76 88 Q100 72 124 88 L180 96 L180 112 L128 116 Q116 130 112 182 L88 182 Q84 130 72 116 L20 112 Z" fill="#232830"/><circle cx="100" cy="105" r="25" fill="#14171c" stroke="#ffb000" stroke-width="2"/><rect x="94" y="7" width="12" height="16" fill="#ffb000"/></svg></div></div>
+  <div id="oklar" class="gizli"><button id="okSol">◀</button><button id="okSag">▶</button></div>
+  <div id="pedallar"><button id="pFren" class="pedal fren"><span>Fren</span></button><button id="pGaz" class="pedal gaz"><span>Gaz</span></button></div>
+  <button id="eylem" class="gizli"></button>
+</div>
+
+<div id="dondur"><div>📱↻</div><p>Telefonu yan çevir</p></div>
+<script type="module" src="oyun.js?s=4d3ee37b"></script>
+</body>
+</html>
