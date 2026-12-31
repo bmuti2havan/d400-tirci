@@ -37,5 +37,11 @@ Avsallar – Alanya arasında tır sürme oyunu (tarayıcıda, telefonu yan tutu
 - "Column Gear Select Down (mono).wav" — E-Audio (https://freesound.org/s/118242/), CC0
 - "Henkilöauto, suuntavilkku, suuntamerkki / A car, indicator, turn signal, interior, Saab 9000 Turbo, a 1993 model" — YleArkisto (https://freesound.org/s/249646/), CC BY
 - "WaHi Airbrakes blast.mp3" — chripei (https://freesound.org/s/393663/), CC0
+- "Bus Pop" — lauramellis (https://freesound.org/s/263116/), CC0
+- "Bus Step Lowering FS.wav" — Sailor55 (https://freesound.org/s/87316/), CC BY
+- "Train Air Brake 02.wav" — totalcult (https://freesound.org/s/388565/), CC0
+- "Rain.wav" — glitterglass (https://freesound.org/s/420469/), CC0
+- "car windshield wipers seamless loop 2 slow squeaky.wav" — RutgerMuller (https://freesound.org/s/50903/), CC0
+- "thunder_EF.wav" — mrtunes (https://freesound.org/s/21847/), CC0
 
 Lisanslar: https://creativecommons.org/licenses/
