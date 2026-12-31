@@ -87,23 +87,23 @@ button:focus-visible{outline:3px solid var(--sari);outline-offset:2px}
 .dugmeler button{background:#0b0f14b8;border:2px solid #ffffff2c;border-radius:8px;padding:6px 7px;font-size:11.5px;font-weight:700;white-space:nowrap}
 .dugmeler button.on{background:var(--mavi);border-color:#fff}
 
-#direksiyon{position:absolute;left:calc(10px + var(--l));bottom:8px;width:min(172px,40vh);aspect-ratio:1}
-#teker{width:100%;height:100%;will-change:transform}#teker svg{width:100%;height:100%;filter:drop-shadow(0 4px 10px #0008)}
+#direksiyon{position:absolute;left:calc(10px + var(--l));bottom:8px;width:min(200px,47vh);aspect-ratio:1}
+#teker{width:100%;height:100%;will-change:transform;transform-origin:50.1% 51.1%}#teker img{width:100%;height:100%;display:block;pointer-events:none;filter:brightness(1.35) contrast(1.05) drop-shadow(0 0 1px #cfe6f2aa) drop-shadow(0 6px 12px #000a)}
 .kabinde #teker{opacity:0}
 .kabinde .hiz,.kabinde #harita{display:none}
 .kabinde .orta-alt{bottom:4px;grid-template-columns:40px auto 40px}
 .kabinde .sinyal{height:34px;width:40px;opacity:.75}.kabinde .dugmeler{grid-column:2;grid-row:1}
 .kabinde .dugmeler button{background:#0b0f1499;border-width:1px}
 .kabinde .ust-sag{background:#0b0f1488}
-.kabinde .pedal{opacity:.82}
+.kabinde .pedal{opacity:.88}
 #oklar{position:absolute;left:calc(10px + var(--l));bottom:14px;display:flex;gap:10px}
 #oklar button{width:74px;height:86px;border-radius:14px;background:#0b0f14b8;border:2px solid #ffffff38;font-size:30px}
 #oklar button.on{background:var(--mavi)}
 #pedallar{position:absolute;right:calc(12px + var(--r));bottom:10px;display:flex;gap:12px;align-items:flex-end}
-.pedal{border-radius:14px;background:repeating-linear-gradient(180deg,#59616c 0 6px,#2b3037 6px 13px)!important;border:3px solid #aab3be!important;display:flex;align-items:flex-end;justify-content:center;padding-bottom:6px;font-weight:900;font-size:13px}
+.pedal{position:relative;border-radius:12px;border:0!important;background:radial-gradient(circle at 50% 50%,#0d0f12 34%,#0000 37%) 0 0/16px 16px,linear-gradient(155deg,#e3e7ea,#8d949b 38%,#c9ced2 55%,#6d747b)!important;box-shadow:inset 0 0 0 3px #22262b,inset 0 0 0 4px #ffffff55,0 7px 14px #000a;display:flex;align-items:flex-end;justify-content:center;padding-bottom:7px;font-weight:900;font-size:13px;transition:transform .08s}
 .pedal span{background:#0b0f14d0;border-radius:5px;padding:1px 7px}
 .pedal.fren{width:80px;height:92px}.pedal.gaz{width:64px;height:136px}
-.pedal.on{filter:brightness(1.5);transform:translateY(3px) scale(.97)}
+.pedal.on{filter:brightness(.8);transform:perspective(260px) rotateX(-16deg) translateY(4px)}
 #eylem{position:absolute;left:50%;bottom:126px;transform:translateX(-50%);background:var(--yesil);color:#03210f;border-radius:12px;padding:11px 26px;font-size:19px;font-weight:900;text-shadow:none;box-shadow:0 6px 22px #0008;white-space:nowrap}
 
 #dondur{display:none;position:fixed;inset:0;z-index:20;background:var(--gece);flex-direction:column;align-items:center;justify-content:center;gap:12px;font-size:20px}
