@@ -89,8 +89,13 @@ button:focus-visible{outline:3px solid var(--sari);outline-offset:2px}
 
 #direksiyon{position:absolute;left:calc(10px + var(--l));bottom:8px;width:min(172px,40vh);aspect-ratio:1}
 #teker{width:100%;height:100%;will-change:transform}#teker svg{width:100%;height:100%;filter:drop-shadow(0 4px 10px #0008)}
-.kabinde #direksiyon{opacity:.6;width:min(140px,32vh)}
-.kabinde .hiz{opacity:0}
+.kabinde #teker{opacity:0}
+.kabinde .hiz,.kabinde #harita{display:none}
+.kabinde .orta-alt{bottom:4px;grid-template-columns:40px auto 40px}
+.kabinde .sinyal{height:34px;width:40px;opacity:.75}.kabinde .dugmeler{grid-column:2;grid-row:1}
+.kabinde .dugmeler button{background:#0b0f1499;border-width:1px}
+.kabinde .ust-sag{background:#0b0f1488}
+.kabinde .pedal{opacity:.82}
 #oklar{position:absolute;left:calc(10px + var(--l));bottom:14px;display:flex;gap:10px}
 #oklar button{width:74px;height:86px;border-radius:14px;background:#0b0f14b8;border:2px solid #ffffff38;font-size:30px}
 #oklar button.on{background:var(--mavi)}
